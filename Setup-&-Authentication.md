@@ -18,17 +18,15 @@ After logging in Console:
 1. Select **Security**.
 1. In the **Security** page, you can find the API key in the **Keys** section.
 
+If you have trouble finding this, you can post in our [community forum](https://community.amity.co/) so our support team can assist you.
+
 ```swift
 import AmityUIKit
 
 // in order to use AmityRegionalEndpoint enum, importing AmitySDK is required.
 import AmitySDK 
 
-AmityUIKitManager.setup(
-    apiKey: "YOUR_API_KEY",
-    httpUrl: AmityRegionalEndpoint.EU,  // optional param, defaulted as SG region
-    socketUrl: AmityRegionalEndpoint.EU // optional param, defaulted as SG region
-)fAmityUIKitManager.setup
+AmityUIKitManager.setup(apiKey: "api-key", region: .global)
 ```
 
 | :memo:        |  AmityUIKitManager.setup should only be called once when app starts running. Calling the method repeatedly will create connection problems.     |
@@ -36,29 +34,41 @@ AmityUIKitManager.setup(
 
 
 ## Specify Endpoints Manually (Optional)
-You can specify endpoints manually via optional parameters. API endpoints for each data center are different so you need to adjust the endpoint accordingly. 
+By default, AmityClient will connect to `AmityRegion.SG`. You can specify endpoints manually via `AmityEndpoint` struct. API endpoints for each data center are different so you need to adjust the endpoint accordingly. 
+
+```swift
+let endpoint = AmityEndpoint(httpUrl: "http-endpoint",
+                             rpcUrl: "rpc-endpoint",
+                             mqttHost: "mqtt-host")
+        
+AmityUIKitManager.setup(apiKey: "api-key", endpoint: endpoint)
+```
+
 We currently support multi-data center capabilities for the following regions:
 
-| Region  | Endpoint | Endpoint URL |
-| ------------- | ------------- | ------------- |
-| Europe  | AmityRegionalEndpoint.EU  | api.eu.amity.co  |
-| Singapore  | AmityRegionalEndpoint.SG  | api.sg.amity.co  |
-| United States  | AmityRegionalEndpoint.US  | api.us.amity.co |
+| Region  | Endpoint |
+| ------------- | ------------- |
+| Europe  | AmityRegion.EU  |
+| Singapore  | AmityRegion.SG  |
+| United States  | AmityRegion.US  |
 
 
 # Authentication
 ## Register device
-To use any SDK feature, you must first register the current device with a userId. A device registered with an userId will be permanently tied to that userId until you explicitly unregister the device, or until the device has been inactive for more than 90 days. A device registered with a specific userId will receive all messages belonging to that user.
-Additionally, an optional displayName can be provided if you wish to have this user identified in push notifications.
+To use any SDK feature, you must first register the current device with a `userId`. A device registered with an `userId` will be permanently tied to that `userId` until you explicitly unregister the device, or until the device has been inactive for more than 90 days. A device registered with a specific `userId` will receive all messages belonging to that user.
+
+Additionally, an optional `displayName` can be provided if you wish to have this user identified in push notifications.
 ```swift
 AmityUIKitManager.registerDevice(withUserId: "USER_ID", displayName: "Ali Connors", authToken: "AUTH_TOKEN")
 ```
 
 ## Register device for push notifications
 Registering your app for push notifications will require a device token as a parameter.
+
 Amity's UIKit does not manage:
 * User-facing requests for push notifications and authorizations
 * The creation and refreshing of push notification tokens
+
 It's up to your app to take those steps and pass the device token.
 ```swift
 UIKitManager.registerDeviceForPushNotification("device-token") { isSuccess, error in
