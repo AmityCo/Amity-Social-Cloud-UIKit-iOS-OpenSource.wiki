@@ -7,6 +7,8 @@ There are many components that you can use and integrate into your existing appl
 Amity UIKit provides already built UI elements on single page. You can change the appearance, such as color and typography, in the [global settings](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-Themes). However, the UIKit does not allow you to replace these small components with other views. In addition,  you cannot modify the view hierarchy inside the page.
 
 Below is the hierarchy list of our components that you can customize.
+
+### Community
 <ul>
      <li>Community home page</li>
      <ul>
@@ -35,28 +37,44 @@ Below is the hierarchy list of our components that you can customize.
                <li>Community push notification setting - post relate event page</li>
           </ul>
      </ul>
-     <li>Post creation page</li>
-     <ul>
-          <li>Livestream post</li>
-     </ul>
-     <li>Post detail page</li>
-     <li>Post edit page</li>
-     <li>Comment creation</li>
-     <li>Comment edit page</li>
      <li>Community profile page</li>
      <ul>
           <li>Community feed</li>
           <li>Media gallery</li>
      </ul>
      <li>Community member page</li>
+</ul>
+
+### Post
+<ul>
+     <li>Post creation page</li>
+     <ul>
+          <li>Livestream post</li>
+     </ul>
+     <li>Post detail page</li>
+     <li>Post edit page</li>
+     <li>Post target selection page</li>
+</ul>
+
+### Comment
+<ul>
+     <li>Comment creation</li>
+     <li>Comment edit page</li>
+</ul>
+
+### User
+<ul>
      <li>User profile page</li>
      <ul>
           <li>User feed</li>
      </ul>
      <li>User profile edit page</li>
      <li>User setting page</li>
+</ul>
+
+### Follow/Unfollow
+<ul>
      <li>Following/Follower user list page</li>
      <li>Follow request page</li>
-     <li>Member selection page</li>
-     <li>Post target selection page</li>
+     <li>Member selection page</li>     
 </ul>
