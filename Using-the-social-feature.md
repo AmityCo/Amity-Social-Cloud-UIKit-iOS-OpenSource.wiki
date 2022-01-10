@@ -10,14 +10,14 @@ Below is the hierarchy list of our components that you can customize.
 
 ### Community
 <ul>
-     <li>Community home page</li>
+     <li>[Community home page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-home-page)</li>
      <ul>
-          <li>Newsfeed</li>
+          <li>[Newsfeed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Newsfeed)</li>
           <ul>
                <li>Global feed</li>
                <li>My community preview</li>
           </ul>
-          <li>Explore tab</li>
+          <li>[Explore tab](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Explore-tab)</li>
           <ul>
                <li>Recommended communities</li>
                <li>Top trending</li>
