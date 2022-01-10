@@ -16,7 +16,7 @@ Below is the hierarchy list of our components that you can customize.
         * [My community preview](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/My-Community-Preview)
     * [Explore tab](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Explore-tab)
         * [Recommended communities](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Recommended-communities)
-        * Top trending
+        * [Top trending](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Top-trending)
         * Categories
 * My community page
 * Category list page
