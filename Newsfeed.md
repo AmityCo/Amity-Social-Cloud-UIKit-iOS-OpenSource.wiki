@@ -1,3 +1,3 @@
 This page consists of the following components:
-* Global feed
+* [Global feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Global-feed)
 * My community preview
