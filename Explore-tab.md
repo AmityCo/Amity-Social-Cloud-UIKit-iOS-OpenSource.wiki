@@ -2,5 +2,5 @@
 
 This page consists of the following components:
 * [Recommended communities](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Recommended-communities)
-* Top trending communities
+* [Top trending communities](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Top-trending)
 * Categories
