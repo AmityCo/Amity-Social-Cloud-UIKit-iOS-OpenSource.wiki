@@ -9,72 +9,56 @@ Amity UIKit provides already built UI elements on single page. You can change th
 Below is the hierarchy list of our components that you can customize.
 
 ### Community
-<ul>
-     <li>[Community home page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-home-page)</li>
-     <ul>
-          <li>[Newsfeed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Newsfeed)</li>
-          <ul>
-               <li>Global feed</li>
-               <li>My community preview</li>
-          </ul>
-          <li>[Explore tab](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Explore-tab)</li>
-          <ul>
-               <li>Recommended communities</li>
-               <li>Top trending</li>
-               <li>Categories</li>
-          </ul>
-     </ul>
-     <li>My community page</li>
-     <li>Category list page</li>
-     <li>Community list by page</li>
-     <li>Community creation page</li>
-     <li>Community profile edit page</li>
-     <li>Community setting page</li>
-     <ul>
-          <li>Community push notification setting page</li>
-          <ul>
-               <li>Community push notification setting - comment and reply relate event page</li>
-               <li>Community push notification setting - post relate event page</li>
-          </ul>
-     </ul>
-     <li>Community profile page</li>
-     <ul>
-          <li>Community feed</li>
-          <li>Media gallery</li>
-     </ul>
-     <li>Community member page</li>
-</ul>
+
+* [Community home page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-home-page)
+    * [Newsfeed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Newsfeed)
+        * Global feed
+        * My community preview
+    * [Explore tab](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Explore-tab)
+        * Recommended communities
+        * Top trending
+        * Categories
+* My community page
+* Category list page
+* Community list by page
+* Community creation page
+* Community profile edit page
+* Community setting page</li>
+    * Community push notification setting page 
+        * Community push notification setting - comment and reply relate event page
+        * Community push notification setting - post relate event page
+* Community profile page
+    * Community feed
+    * Media gallery
+* Community member page
+
 
 ### Post
-<ul>
-     <li>Post creation page</li>
-     <ul>
-          <li>Livestream post</li>
-     </ul>
-     <li>Post detail page</li>
-     <li>Post edit page</li>
-     <li>Post target selection page</li>
-</ul>
+
+* Post creation page
+    * Livestream post
+* Post detail page
+* Post edit page
+* Post target selection page
+
 
 ### Comment
-<ul>
-     <li>Comment creation</li>
-     <li>Comment edit page</li>
-</ul>
+
+* Comment creation
+* Comment edit page
+
 
 ### User
-<ul>
-     <li>User profile page</li>
-     <ul>
-          <li>User feed</li>
-     </ul>
-     <li>User profile edit page</li>
-     <li>User setting page</li>
-</ul>
+
+* User profile page
+    * User feed
+* User profile edit page
+* User setting page
+
 
 ### Follow/Unfollow
-<ul>
-     <li>Following/Follower user list page</li>
-     <li>Follow request page</li>
-     <li>Member selection page</li>     
-</ul>
+
+* Following/Follower user list page
+* Follow request page
+* Member selection page  
+
