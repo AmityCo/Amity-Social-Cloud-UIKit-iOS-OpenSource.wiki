@@ -30,7 +30,7 @@ Below is the hierarchy list of our components that you can customize.
 * [Community profile page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-profile-page)
     * [Community feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-feed)
     * [Media gallery](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Media-gallery)
-* Community member page
+* [Community member page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-member-page)
 
 
 ### Post
