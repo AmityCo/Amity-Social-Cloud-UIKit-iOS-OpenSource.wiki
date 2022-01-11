@@ -2,7 +2,11 @@ This page shows content of a post including reactions and comments.
 
 ![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Mkk5z5Q-1Ez05jJ0nsT%2F-Mkk9Suq49DFCK-O7KBK%2Fpost%20creation.png?alt=media&token=c1aca295-902a-4720-89c6-573ca8ee419c)
 
-Reply feature is coming soon.
+
+
+| :point_up:    | Reply feature is coming soon. |
+|---------------|:------------------------|
+
 
 # Features
 | Feature | Description |
