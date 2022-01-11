@@ -53,7 +53,7 @@ Below is the hierarchy list of our components that you can customize.
 * [User profile page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/User-profile-page)
     * [User feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/User-feed)
 * [User profile edit page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/User-profile-edit-page)
-* User setting page
+* [User setting page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/User-setting-page)
 
 
 ### Follow/Unfollow
