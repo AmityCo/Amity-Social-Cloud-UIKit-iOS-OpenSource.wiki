@@ -9,4 +9,4 @@ Social Components
 * [Using the social features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-social-feature)
 
 Chat Components
-* Using the chat features
+* [Using the chat features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-chat-features)
