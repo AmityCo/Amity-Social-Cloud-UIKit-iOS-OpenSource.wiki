@@ -28,7 +28,7 @@ Below is the hierarchy list of our components that you can customize.
         * [Community push notification setting - comment and reply relate event page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-push-notification-setting----Comment-and-reply-relate-event-page)
         * [Community push notification setting - post relate event page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-push-notification-setting---post-relate-event-page)
 * [Community profile page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-profile-page)
-    * Community feed
+    * [Community feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-feed)
     * Media gallery
 * Community member page
 
