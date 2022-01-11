@@ -66,7 +66,7 @@ You can mention users in a livestream post.
 
 ![](https://docs.amity.co/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2Fn1cWeaBlwvV0x6356ctT%2Flivestream.png?alt=media&token=a35cbdac-fd7a-4416-bca8-f8dcf04324b4)
 
-To create a live stream post and for a detailed discussion on the live stream features, refer to  documentation.
+To create a live stream post and for a detailed discussion on the live stream features, refer to our [Livestream post](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Livestream-post) documentation.
 
 
 | :memo:        | Refer to our [Livestream](https://docs.amity.co/video/typescript/live-stream) documentation to enable live stream functionalities.      |
