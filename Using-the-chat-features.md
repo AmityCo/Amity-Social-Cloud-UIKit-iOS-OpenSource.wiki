@@ -1,0 +1,16 @@
+# Whole feature using default settings
+
+You can use the whole chat features with the default settings. This is the quickest way to start using the Chat features. All the default logic and navigation has already been defined.
+
+![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6lDkA1NVY8DsABj8p%2F-MX6lWEV7AxcbcJ83ekN%2Fimage%20(37).png?alt=media&token=b7b9e2e2-dfff-4867-9332-f066f87fab7d)
+
+# Component customization
+There are many components that you can use and integrate into your existing application. UIKit provides already built UI elements in one page. You can change the appearances, such as color and typography in the [global settings](https://docs.amity.co/uikit/ios/theme). However, UIKit does not allow you to replace these small components with other views. In addition, you cannot modify the view hierarchy inside the page.
+
+Below is the hierarchy list of our components that you can customize.
+
+* Chat home page
+    * Recent chat
+* Chat room page
+* Message bubble
+
