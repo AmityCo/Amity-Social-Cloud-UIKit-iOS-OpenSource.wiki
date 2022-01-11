@@ -76,6 +76,5 @@ To create a live stream post and for a detailed discussion on the live stream fe
 | Feature | Description |
 | ------------- | ------------- |
 | Post creation | Create post by adding content such as text, images, videos, and files |
-| Mention in post | Mention users in post by typing @ to activate mention suggestion and selecting their names in the suggestion list. Up to 30 users can be mentioned per post.
+| Mention in post | Mention users in post by typing @ to activate mention suggestion and selecting their names in the suggestion list. Up to 30 users can be mentioned per post. <br> <br> An alert will be shown if character count is greater than 50000 or mentions count is greater than 30. |
 
-An alert will be shown if character count is greater than 50000 or mentions count is greater than 30. |
