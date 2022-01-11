@@ -8,7 +8,7 @@ This page shows the profile of a community including its own feed.
 
 This page has two components:
 * [Community feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-feed)
-* Media Gallery
+* [Media Gallery](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Media-gallery)
 
 # Features
 
