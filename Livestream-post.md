@@ -19,6 +19,7 @@ You will be able to see the livestream post and interact with it as soon as the 
 To create a livestream post, follow these steps:
 
 1. Create a livestream post by selecting Livestream from the pop-up and selecting a location where you want to post the stream.
+
     ![](https://docs.amity.co/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FQk7YgsnW7UPxoh2FnAIY%2Flocation1.png?alt=media&token=3c3229b0-6c70-467a-995e-8d4c40719d99)
 
 2. Provide a title and description for your livestream. The Go live button will not enable if you don't provide a title and description.
