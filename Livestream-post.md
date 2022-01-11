@@ -22,6 +22,7 @@ To create a livestream post, follow these steps:
     ![](https://docs.amity.co/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FQk7YgsnW7UPxoh2FnAIY%2Flocation1.png?alt=media&token=3c3229b0-6c70-467a-995e-8d4c40719d99)
 
 2. Provide a title and description for your livestream. The Go live button will not enable if you don't provide a title and description.
+
     ![](https://docs.amity.co/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FeU6P8WLIUq7dtcgRPExt%2Ftitle.png?alt=media&token=fea2c552-44b9-4dd6-b3a4-29a1d8ac40ff)
 
 3. Add a cover thumbnail from your media gallery for the livestream post and preview the cover image. This step however is optional. You may also update and delete the cover thumbnail.
