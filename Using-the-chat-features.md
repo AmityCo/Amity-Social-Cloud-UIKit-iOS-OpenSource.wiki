@@ -9,7 +9,7 @@ There are many components that you can use and integrate into your existing appl
 
 Below is the hierarchy list of our components that you can customize.
 
-* Chat home page
+* [Chat home page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Chat-home-page)
     * Recent chat
 * Chat room page
 * Message bubble
