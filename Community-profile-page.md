@@ -7,7 +7,7 @@ This page shows the profile of a community including its own feed.
 ![Community creator view](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MkfDYYqmsT8b2rdnTtf%2F-MkfomWluCqAKdE7ri2q%2FCommunityCreatorView.png?alt=media&token=7a9464fe-c66b-405e-a4fa-226f28ace276)
 
 This page has two components:
-* Community feed
+* [Community feed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-feed)
 * Media Gallery
 
 # Features
