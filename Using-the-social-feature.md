@@ -44,7 +44,7 @@ Below is the hierarchy list of our components that you can customize.
 
 ### Comment
 
-* Comment creation
+* [Comment creation](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Comment-creation)
 * Comment edit page
 
 
