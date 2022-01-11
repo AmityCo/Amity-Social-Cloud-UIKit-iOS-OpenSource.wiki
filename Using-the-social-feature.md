@@ -58,7 +58,7 @@ Below is the hierarchy list of our components that you can customize.
 
 ### Follow/Unfollow
 
-* Following/Follower user list page
+* [Following/Follower user list page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Following-and-Follower-user-list-page)
 * Follow request page
 * Member selection page  
 
