@@ -37,7 +37,7 @@ Below is the hierarchy list of our components that you can customize.
 
 * [Post creation page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Post-creation-page)
     * [Livestream post](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Livestream-post)
-* Post detail page
+* [Post detail page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Post-detail-page)
 * Post edit page
 * Post target selection page
 
