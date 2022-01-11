@@ -60,5 +60,5 @@ Below is the hierarchy list of our components that you can customize.
 
 * [Following/Follower user list page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Following-and-Follower-user-list-page)
 * [Follow request page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Follow-request-page)
-* Member selection page  
+* [Member selection page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Member-selection-page)  
 
