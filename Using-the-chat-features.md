@@ -12,5 +12,4 @@ Below is the hierarchy list of our components that you can customize.
 * [Chat home page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Chat-home-page)
     * [Recent chat](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Recent-chat)
 * [Chat room page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Chat-room-page)
-* Message bubble
 
