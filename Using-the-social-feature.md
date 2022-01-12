@@ -8,6 +8,10 @@ Amity UIKit provides already built UI elements on single page. You can change th
 
 Below is the hierarchy list of our components that you can customize.
 
+### Common
+
+* [Navigation bar](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Navigation-bar)
+
 ### Community
 
 * [Community home page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Community-home-page)
