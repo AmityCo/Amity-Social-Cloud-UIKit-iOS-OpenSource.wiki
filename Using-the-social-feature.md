@@ -1,3 +1,5 @@
+![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MXBLJiokFMAbOvC3COP%2F-MXBM3N4ZVwh-MkT_4R9%2Fimage%20(2).png?alt=media&token=ba22ead4-d171-475b-823a-91a82f39bd3b)
+
 # Whole feature using default settings
 
 You can use the whole social feature with the default settings. This is the quickest way to start using the Community feature. All the default logic and navigation has already been defined.
