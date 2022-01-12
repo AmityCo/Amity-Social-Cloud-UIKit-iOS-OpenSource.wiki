@@ -10,3 +10,4 @@ It has the following components:
     * [Image message bubble](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Image-message-bubble)
     * [Audio message bubble](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Audio-message-bubble)
 * [Edit text message page](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Edit-text-message-page)
+* [Compose bar](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Compose-bar)
