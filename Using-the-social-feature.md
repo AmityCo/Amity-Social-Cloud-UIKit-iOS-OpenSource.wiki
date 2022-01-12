@@ -14,6 +14,7 @@ Below is the hierarchy list of our components that you can customize.
 
 * [Navigation bar](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Navigation-bar)
 * [Event Handling](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Event-handling)
+* [Roles & Permissions](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Roles-&-Permissions)
 
 ### Community
 
