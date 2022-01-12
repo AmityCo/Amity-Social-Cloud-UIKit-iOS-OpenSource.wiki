@@ -1,3 +1,5 @@
+![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX60ogKlcKvZFR15-4g%2F-MX61l0fK7q_VPd-Z5tJ%2Fimage%20(17).png?alt=media&token=bbad9406-1109-42c2-a26b-585fd6b28f58)
+
 # Whole feature using default settings
 
 You can use the whole chat features with the default settings. This is the quickest way to start using the Chat features. All the default logic and navigation has already been defined.
