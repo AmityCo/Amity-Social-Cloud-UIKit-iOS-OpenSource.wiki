@@ -4,7 +4,7 @@ This page shows all the messages in a direct chat.
 
 It has the following components:
 * [Message list page header](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Message-list-page-header)
-* Message list
+* [Message list](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Message-list)
 * Message bubble
     * Text message bubble
     * Image message bubble
