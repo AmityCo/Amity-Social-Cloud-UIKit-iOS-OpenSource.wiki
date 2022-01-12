@@ -5,11 +5,7 @@ Getting Started
 * [Setup & Authentication](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Setup-&-Authentication)
 * [Using Themes](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-Themes)
 
-Social Components
-* [Using the social features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-social-feature)
-
-Chat Components
-* [Using the chat features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-chat-features)
-
-Video Components
-* [Livestream](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Livestream)
+UIKit Components
+* [Social features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-social-feature)
+* [Chat features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-chat-features)
+* [Video feature](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Livestream)
