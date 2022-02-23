@@ -17,3 +17,14 @@ UIKit uses a small set of declared colors to simplify the design task for develo
 | Base Inverse | Text presented on dark background  | #FFFFFF  |
 | Message Bubble | Background color of message bubble sent by the user  | #1054DE  |
 | Message Bubble Inverse | Background color of message bubble sent to the user  | #EBECEF  |
+
+## Typography
+The `AmityTypography` is a class that manages a set of `UIFont` properties used in Amity UIKit. All fonts used in our UIKit are configured under this class. 
+| Element | Font/Weight | Size (points) |
+| ------------- | ------------- | ------------- |
+| HeaderLine | System/Bold | 20 |
+| Title | System/Semibold | 17 |
+| Body | System/Regular | 15 |
+| Body bold | System/Semibold | 15 |
+| Caption | System/Regular | 13 |
+| Caption bold | System/Semibold | 13 |
