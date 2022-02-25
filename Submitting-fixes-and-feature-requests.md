@@ -2,7 +2,7 @@ For bugs and feature requests, please create an issue from the AmityUIKit reposi
 
 **To create an issue from the repository:**
 
-1. Navigate to the [AmityUIKit Open ****Source project](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource).
+1. Navigate to the [AmityUIKit Open Source project](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource).
 1. Under your repository name, click  **Issues**.
 1. Click **New Issue**.
 1. Provide a title and description for your issue.
