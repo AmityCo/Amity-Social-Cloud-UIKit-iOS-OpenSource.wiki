@@ -1,3 +1,9 @@
+Guidelines
+* [Customizing Amity UIKit Open Source](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Customizing-Amity-UIKit-Open-Source)
+* [Contributing to Amity UIKit Open Source](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Contributing-to-Amity-UIKit-Open-Source)
+* [Submitting fixes and feature requests](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Submitting-fixes-and-feature-requests)
+
+
 Getting Started
 * [Introduction](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki)
 * [Overview](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Overview)
