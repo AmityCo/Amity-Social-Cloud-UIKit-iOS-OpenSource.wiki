@@ -17,3 +17,8 @@ Like any other open source projects, changes that you will contribute to our ope
 
 | :memo:        | It's important to provide as much useful information and a rationale for why you're making this pull request so we can properly assess and deliberate on the approval.      |
 |---------------|:------------------------|
+
+
+Other related pages:
+* [Customizing Amity UIKit Open Source](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Customizing-Amity-UIKit-Open-Source)
+* [Submitting fixes and feature requests](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Submitting-fixes-and-feature-requests)
