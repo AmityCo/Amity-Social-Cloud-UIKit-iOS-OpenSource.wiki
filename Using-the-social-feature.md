@@ -1,4 +1,4 @@
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MXBLJiokFMAbOvC3COP%2F-MXBM3N4ZVwh-MkT_4R9%2Fimage%20(2).png?alt=media&token=ba22ead4-d171-475b-823a-91a82f39bd3b)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6Zt3inn7cp46Ach-L%2F-MX6_6ObYYbCN0spva0t%2FScreen%20Shot%202563-10-26%20at%2014.46.25.png?alt=media&token=667e95a1-ae4a-49c8-8b28-eadcb284b8f5)
 
 # Whole feature using default settings
 
