@@ -1,4 +1,4 @@
-# Requirement
+# Requirements
 * iOS 11.0 or higher
 * Swift 5
 * Xcode 11.7
