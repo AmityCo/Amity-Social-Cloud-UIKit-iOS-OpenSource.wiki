@@ -13,5 +13,5 @@ This is the main landing page of a community.
 ![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6_B259JI1iaIi2TMz%2F-MX6a2-zXMnUI1ovDGXY%2Fimage%20(1)%20(1).png?alt=media&token=a2277af8-da9e-427b-b0c5-9bf5ce7dbbbd)
 
 This page consists of two components represented in tabs.
-* Newsfeed
-* Explore
+* [Newsfeed](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Newsfeed)
+* [Explore](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Explore-tab)
