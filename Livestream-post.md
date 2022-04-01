@@ -72,3 +72,32 @@ After ending your livestreaming, the playback video may not be available instant
 
 The livestream has ended but the playback is still transcoding
 ![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FE3EIc63gcKYH9BzFHFuK%2Fended.png?alt=media&token=96ac9d83-9874-4f5b-9916-db04bec5844d)
+
+### Playback
+
+When the playback video is already available for viewing, a **RECORDED** indicator is shown on the video post.
+
+Playing a recorded stream and an option to report the post
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FYpoTCiE3KVVzCAVDT5m3%2Freport.png?alt=media&token=78e6b963-6311-4841-a316-b4d832969db2)
+
+### Idle state
+
+The livestream may be in idle state. This happens when you delete the livestream in console or or other issues that will not enable the livestreaming to start. The viewer will see a message that the  stream is currently unavailable.
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FE5ye9Uv4e3r9LRFWDeUN%2Fidle.png?alt=media&token=d6e41980-1502-445e-ae5c-2707bf7347af)
+
+### Read-only mode
+
+A livestream post will have the same privacy and access controls as with the other posts. This means that users without the permission, such as those who are not members of the community, won’t be able to view the livestreaming/playback video in a private community. If the community is public, non-members can view the post as read only so they won't be able to interact with it.
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2F8ihnZyU5t1u9kE9aH8U2%2Fread%20only.png?alt=media&token=6202ae13-3f1e-46e1-a501-7b93a3816fa5)
+
+# Permissions
+
+If it's your first time creating a livestream, your device will prompt to allow access to your device's camera and microphone.
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FAsJdA4Id4LxG2n0ItKcX%2Fpermission.png?alt=media&token=bd5114ea-a4e0-45af-9ed8-d6ad4cc02932)
+
+You need to allow access to be able to start a livestream. The pop-up below will not show once you allow access to your camera and microphone.
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2Fz2BLnM8NlgizrgVQCdqy%2Fallow.png?alt=media&token=dfee857e-132b-4963-b664-af979a1e89ca)
