@@ -1,8 +1,11 @@
-![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6Zt3inn7cp46Ach-L%2F-MX6_6ObYYbCN0spva0t%2FScreen%20Shot%202563-10-26%20at%2014.46.25.png?alt=media&token=667e95a1-ae4a-49c8-8b28-eadcb284b8f5)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6XtQQcXb2kJueKxmV%2F-MX6YDgo8BXSCj2vjbbP%2Fimage%20(8)%20(1).png?alt=media&token=c74f97c2-e8e1-463e-b782-79e5cbf9819c)
 
 # Whole feature using default settings
 
 You can use the whole social feature with the default settings. This is the quickest way to start using the Community feature. All the default logic and navigation has already been defined.
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6Zt3inn7cp46Ach-L%2F-MX6_6ObYYbCN0spva0t%2FScreen%20Shot%202563-10-26%20at%2014.46.25.png?alt=media&token=667e95a1-ae4a-49c8-8b28-eadcb284b8f5)
+
 
 # Component customization
 There are many components that you can use and integrate into your existing application.
