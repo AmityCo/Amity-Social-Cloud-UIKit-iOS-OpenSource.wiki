@@ -14,4 +14,4 @@
 ### UIKit Components
 * [Social features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-social-feature)
 * [Chat features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Using-the-chat-features)
-* [Video features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Livestream)
+* [Video features](https://github.com/AmityCo/Amity-Social-Cloud-UIKit-iOS-OpenSource/wiki/Video-UIKit)
