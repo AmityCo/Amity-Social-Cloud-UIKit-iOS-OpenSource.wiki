@@ -2,7 +2,7 @@
 Go to Xcode and create a project for iOS.
 1. Enter a project name
 1. Select Swift as your language option
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6YeOLsGVRoMoJ21Gz%2F-MX6Yjv6qOV3GbInde2I%2Fimage%20(9).png?alt=media&token=63de5236-1773-4db4-acde-9c3d82ec4d30)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6YeOLsGVRoMoJ21Gz%2F-MX6Yjv6qOV3GbInde2I%2Fimage%20(9).png?alt=media&token=63de5236-1773-4db4-acde-9c3d82ec4d30)
 
 
 # Using Dependency Manager
