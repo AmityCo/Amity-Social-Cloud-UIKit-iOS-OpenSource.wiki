@@ -75,10 +75,13 @@ To create a live stream post and for a detailed discussion on the live stream fe
 # Features
 | Feature | Description |
 | ------------- | ------------- |
-| Post creation | Create post by adding content such as text, images, videos, and files |
+| Post creation | Create post by adding content such as text, images, videos, and files.  <br> <br> Refer to Supported types below for more details.|
 | Mention in post | Mention users in post by typing @ to activate mention suggestion and selecting their names in the suggestion list. Up to 30 users can be mentioned per post. <br> <br> An alert will be shown if character count is greater than 50000 or mentions count is greater than 30. |
 
 ### Supported types
 * File: All file types are supported
 * Image: JPG, JPEG, and PNG
 * Video: 3GP, AVI, FLV, MP4 and MPEG-2
+
+| :memo:        | 1. The maximum file, image, or video size that you can upload is 1 GB.  <br> 2. Uploaded images or videos whose format is not supported (e.g. HEIC, HEVC) will be automatically converted to PNG for images and MP4 for videos.     |
+|---------------|:------------------------|
