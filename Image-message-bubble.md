@@ -1,6 +1,6 @@
 An image message bubble is a message bubble with an image content. It appears when you send or receive a message with an image.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6mOL4b7eTN6kNYsg5%2F-MX6n4xw9WXfDwJU2_zd%2Fimage%20(46).png?alt=media&token=8007084c-7d08-434f-a47a-400fe98b27bf)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6mOL4b7eTN6kNYsg5%2F-MX6n4xw9WXfDwJU2_zd%2Fimage%20(46).png?alt=media&token=8007084c-7d08-434f-a47a-400fe98b27bf)
 
 # Features
 
@@ -12,7 +12,7 @@ An image message bubble is a message bubble with an image content. It appears wh
 
 # Image preview page
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6mOL4b7eTN6kNYsg5%2F-MX6n9eVnTa5lLGuRrix%2Fimage%20(47).png?alt=media&token=dedca44f-b096-4d8e-bf75-606f49c9dffa)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6mOL4b7eTN6kNYsg5%2F-MX6n9eVnTa5lLGuRrix%2Fimage%20(47).png?alt=media&token=dedca44f-b096-4d8e-bf75-606f49c9dffa)
 
 # Features
 
