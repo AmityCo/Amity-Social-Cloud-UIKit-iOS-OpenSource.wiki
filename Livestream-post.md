@@ -54,3 +54,21 @@ To create a livestream post, follow these steps:
 
     Note: You have the option to edit or delete the livestream post from the feed.
 
+# Viewing a livestream post
+
+### Live
+
+Other viewers can watch your livestreaming while you are simultaneously recording it. They will see a LIVE indicator on the video. 
+
+Tapping the play button in the livestream post will play the video in a full screen mode.
+
+Livestream in full screen
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FLHXPsxXDa586uxBmDARD%2Fview%20live%203.png?alt=media&token=067df92b-272d-4a4c-9c89-794e51df1325)
+
+### Livestream ended
+
+After ending your livestreaming, the playback video may not be available instantly for viewers to see while it is still in the process of producing the playback video. The viewers will see a message that the playback will be available for watching shortly.
+
+The livestream has ended but the playback is still transcoding
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FE3EIc63gcKYH9BzFHFuK%2Fended.png?alt=media&token=96ac9d83-9874-4f5b-9916-db04bec5844d)
