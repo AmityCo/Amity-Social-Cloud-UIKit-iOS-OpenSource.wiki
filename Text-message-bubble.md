@@ -1,6 +1,6 @@
 Text message bubble is a message bubble with text content. It appears when you receive or send a text message.  
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6mOL4b7eTN6kNYsg5%2F-MX6mzGIxjV8qMxFVu87%2Fimage%20(45).png?alt=media&token=97a61c93-c038-4b3b-83e3-e4c1abe8540a)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6mOL4b7eTN6kNYsg5%2F-MX6mzGIxjV8qMxFVu87%2Fimage%20(45).png?alt=media&token=97a61c93-c038-4b3b-83e3-e4c1abe8540a)
 
 # Features
 
