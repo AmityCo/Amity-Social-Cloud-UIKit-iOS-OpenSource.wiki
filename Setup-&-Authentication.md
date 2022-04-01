@@ -17,7 +17,7 @@ After logging in Console:
 1. Click **Settings** to expand the menu.
 1. Select **Security**.
 1. In the **Security** page, you can find the API key in the **Keys** section. <br>
-![](https://docs.amity.co/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FFgN0XSabkhbzMFyOCS3O%2FiosConsole.png?alt=media&token=9e54aa8d-b4a8-481a-bd0f-2b7cac695867)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MX0mOAVWkotGme0iRzu%2Fuploads%2FFgN0XSabkhbzMFyOCS3O%2FiosConsole.png?alt=media&token=9e54aa8d-b4a8-481a-bd0f-2b7cac695867)
 
 
 If you have trouble finding this, you can post in our [community forum](https://community.amity.co/) so our support team can assist you.
