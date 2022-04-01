@@ -1,6 +1,6 @@
 This page provides option for user to manage the community.
 
-![https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MXGhj0Fyk8CO4rkj3EU%2F-MXGji0tyOJI0U-UkyrS%2Fimage.png?alt=media&token=e508860f-5220-4474-9187-d825efb2604d)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MXGhj0Fyk8CO4rkj3EU%2F-MXGji0tyOJI0U-UkyrS%2Fimage.png?alt=media&token=e508860f-5220-4474-9187-d825efb2604d)
 
 
 # Feature
