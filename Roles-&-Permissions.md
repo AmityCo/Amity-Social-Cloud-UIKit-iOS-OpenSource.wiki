@@ -16,4 +16,4 @@ UIKIT offers you a ready-to-use integration solution with the SDK Role & Permiss
 
 The "Moderator" badge shown on the post indicates that the post was created by a moderator.
 
-![](hhttps://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6kd_W7IwM1mmyZ4jd%2F-MX6kvzJoEHumrR46DFZ%2Fimage%20(35).png?alt=media&token=eac8d0e5-ce7a-4a21-b6a9-a723c21a24d5)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6kd_W7IwM1mmyZ4jd%2F-MX6kvzJoEHumrR46DFZ%2Fimage%20(35).png?alt=media&token=eac8d0e5-ce7a-4a21-b6a9-a723c21a24d5)
