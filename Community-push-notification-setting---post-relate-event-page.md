@@ -1,6 +1,6 @@
 This page is where user can set the push notification related to posts.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6fZeDfi4iyVwp5r1W%2F-MX6fgeyZOmBenq_GmpX%2Fimage%20(16).png?alt=media&token=33311fcb-d90c-49e9-906b-7e94cafaa7af)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MX6fZeDfi4iyVwp5r1W%2F-MX6fgeyZOmBenq_GmpX%2Fimage%20(16).png?alt=media&token=33311fcb-d90c-49e9-906b-7e94cafaa7af)
 
 # Features
 
