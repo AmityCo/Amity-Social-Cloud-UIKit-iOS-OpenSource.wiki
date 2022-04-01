@@ -2,18 +2,18 @@ In this page, user will see the list of the following user (users who the target
 
 ### Following list
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Me4jWqcaSWf4ItQ03LX%2F-Me4k7vZCknkQIkANZJ1%2F1.png?alt=media&token=b1677df6-0ee4-4da1-8afa-5169127cf884)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Me4jWqcaSWf4ItQ03LX%2F-Me4k7vZCknkQIkANZJ1%2F1.png?alt=media&token=b1677df6-0ee4-4da1-8afa-5169127cf884)
 
 ### Follower list
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Me4jWqcaSWf4ItQ03LX%2F-Me4kBZqd5WeM4488FtJ%2F2.png?alt=media&token=7202ed48-b414-443d-a703-5ce66bf5e9c1)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Me4jWqcaSWf4ItQ03LX%2F-Me4kBZqd5WeM4488FtJ%2F2.png?alt=media&token=7202ed48-b414-443d-a703-5ce66bf5e9c1)
 
 | :memo:        | Currently, it is not yet possible to search for users in the Follower/Following lists yet. |
 |---------------|:------------------------|
 
 You can remove users in your Follower list.
 
-![](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Md00pjVs5WYwVazotRw%2F-Md08i-A_moOysBG3JAm%2Fimage.png?alt=media&token=76f10dfc-3e9d-43d4-8ac8-1c5b7a7be6fc)
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-Md00pjVs5WYwVazotRw%2F-Md08i-A_moOysBG3JAm%2Fimage.png?alt=media&token=76f10dfc-3e9d-43d4-8ac8-1c5b7a7be6fc)
 
 # Features
 
