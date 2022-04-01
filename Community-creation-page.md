@@ -1,6 +1,8 @@
 This page provides a form for community creation.
 
-![Default state of community creation page](https://docs.amity.co/~/files/v0/b/gitbook-28427.appspot.com/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MkfDYYqmsT8b2rdnTtf%2F-MkfmgJm4GJuskQbppok%2FcreateCommunityPage.png?alt=media&token=303b3e49-8b3e-431d-96ec-aab7bf5750cd)
+### Default state of community creation page
+
+![](https://2150428603-files.gitbook.io/~/files/v0/b/gitbook-legacy-files/o/assets%2F-MX0mOAVWkotGme0iRzu%2F-MkfDYYqmsT8b2rdnTtf%2F-MkfmgJm4GJuskQbppok%2FcreateCommunityPage.png?alt=media&token=303b3e49-8b3e-431d-96ec-aab7bf5750cd)
 
 # Features
 
